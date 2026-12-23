@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback Acara BNCC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <strong>BNCC Event Feedback</strong>
+    <a href="admin.html">Admin Panel</a>
+  </nav>
+
+  <main class="narrow">
+    <h1>Kirim Feedback</h1>
+    <p>Ceritakan pengalamanmu di workshop, seminar, atau kelas internal BNCC.</p>
+
+    <form id="feedback-form" class="card">
+      <label>Nama
+        <input name="name" maxlength="100" required>
+      </label>
+      <label>Nama Acara
+        <input name="eventName" maxlength="100" required>
+      </label>
+      <label>Rating
+        <select name="rating" required>
+          <option value="">Pilih rating</option>
+          <option value="5">5 - Sangat bagus</option>
+          <option value="4">4 - Bagus</option>
+          <option value="3">3 - Cukup</option>
+          <option value="2">2 - Kurang</option>
+          <option value="1">1 - Sangat kurang</option>
+        </select>
+      </label>
+      <label>Komentar (opsional)
+        <textarea name="comment" rows="4" maxlength="1000"></textarea>
+      </label>
+      <button type="submit">Kirim</button>
+      <p id="message" role="status"></p>
+    </form>
+  </main>
+
+  <script src="form.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Panel - Feedback BNCC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <strong>Admin Panel</strong>
+    <a href="index.html">Form Feedback</a>
+  </nav>
+
+  <main>
+    <h1>Daftar Feedback</h1>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Cari nama, acara, atau komentar">
+      <select id="status-filter" aria-label="Filter status">
+        <option value="">Semua status</option>
+        <option value="open">open</option>
+        <option value="resolved">resolved</option>
+      </select>
+    </div>
+    <p id="info" role="status"></p>
+    <div class="card table-wrap">
+      <table>
+        <thead>
+          <tr><th>Nama</th><th>Acara</th><th>Rating</th><th>Komentar</th><th>Status</th><th>Aksi</th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
